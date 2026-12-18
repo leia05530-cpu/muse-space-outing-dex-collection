@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "外出纪念与图鉴收集",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "图鉴",
+    "印章",
+    "纪念"
+  ],
+  "summary": "纪念照、生物图鉴与印章册，把外出收进册子",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
